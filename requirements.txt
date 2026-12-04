@@ -1,0 +1,10 @@
+docling==2.104.0
+# Docling's own packages, pinned to the versions ParsePdf's lock tested the vendored code with (ruling R7)
+docling-core==2.83.1
+docling-ibm-models==3.13.3
+docling-parse==6.2.0
+rapidocr==3.8.4
+pymupdf==1.27.2.3
+opensearch-py==2.8.0
+requests==2.32.3
+boto3==1.42.54
